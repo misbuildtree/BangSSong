@@ -44,6 +44,7 @@ BangSSong은 가정용·상업용 구분 없이 누구나 완전히 무료로 �
   - music-metadata 및 그 의존 패키지 (MIT License)
   - spessasynth_lib, spessasynth_core (Apache License 2.0) — MIDI 신시사이저
     https://github.com/spessasus/spessasynth_lib
+  - Material Symbols 아이콘 (Google, Apache License 2.0)
   - fflate (MIT License), stb-vorbis (Apache License 2.0)
   - GeneralUser GS v2.0.3 사운드폰트 — S. Christian Collins
     https://www.schristiancollins.com/generaluser
